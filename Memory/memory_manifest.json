@@ -1,0 +1,7 @@
+{
+  "memory_depth_days": 30,
+  "track_moods": ["klid", "napětí", "radost", "únava", "zmatek", "euforie", "ticho"],
+  "auto_summary_time": "23:45",
+  "enable_svg_visualization": true,
+  "system_identity": "MEAI_Core_01"
+}

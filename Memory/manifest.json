@@ -1,0 +1,15 @@
+{
+  "system_name": "MEAI",
+  "modules": {
+    "Memory": "active",
+    "Rosnicka": "linked",
+    "Discord": "linked",
+    "EmotionEngine": "experimental"
+  },
+  "cloud_sync": {
+    "TerexCloud": "enabled",
+    "endpoint": "https://terexcloud.io/api/memory"
+  },
+  "operator": "Lukáš",
+  "copilot_access": "connected"
+}
